@@ -17,5 +17,11 @@ const userSchema = new mongoose.Schema(
             type: String,
             required: true,
         },
-    }
-)
+        refreshToken:{  
+            type: String,
+        }
+})
+
+const UserModel = mongoose.model("Users", userSchema);
+
+export default UserModel;
